@@ -1,0 +1,476 @@
+{
+ "tema": "Começar a dieta na segunda-feira",
+ "prompt_inicial": "Claude, monta minha dieta pra começar segunda. Agora vai, sério",
+ "fable": [
+  {
+   "nome": "geladeira",
+   "acao": "Read(geladeira)",
+   "resultado": "2 ovos e 1 limão"
+  },
+  {
+   "nome": "calorias",
+   "acao": "Bash(./contar)",
+   "resultado": "1 coxinha = 1 dia"
+  },
+  {
+   "nome": "balanca",
+   "acao": "Bash(./zerar)",
+   "resultado": "-2kg (calibrada)"
+  },
+  {
+   "nome": "agua",
+   "acao": "Write(agua.json)",
+   "resultado": "meta: 3L por dia"
+  },
+  {
+   "nome": "marmita",
+   "acao": "Write(marmita.ts)",
+   "resultado": "7 potes alinhados"
+  },
+  {
+   "nome": "frango",
+   "acao": "Bash(./grelhar)",
+   "resultado": "frango sem sal ok"
+  },
+  {
+   "nome": "batata",
+   "acao": "Read(batata.csv)",
+   "resultado": "batata doce x14"
+  },
+  {
+   "nome": "lanche",
+   "acao": "Edit(lanche.md)",
+   "resultado": "biscoito -> maçã"
+  },
+  {
+   "nome": "academia",
+   "acao": "Bash(./matricula)",
+   "resultado": "plano anual pago"
+  },
+  {
+   "nome": "treino",
+   "acao": "Write(treino.json)",
+   "resultado": "ficha A, B e C"
+  },
+  {
+   "nome": "alarme",
+   "acao": "Bash(cron 5h)",
+   "resultado": "alarme às 5h ok"
+  },
+  {
+   "nome": "desculpas",
+   "acao": "Grep(amanha)",
+   "resultado": "47 removidas"
+  },
+  {
+   "nome": "delivery",
+   "acao": "Bash(rm delivery)",
+   "resultado": "apps removidos"
+  },
+  {
+   "nome": "salada",
+   "acao": "Write(alface.py)",
+   "resultado": "alface versionada"
+  },
+  {
+   "nome": "whey",
+   "acao": "Read(rotulo.pdf)",
+   "resultado": "sabor: baunilha"
+  },
+  {
+   "nome": "doce",
+   "acao": "Grep(brigadeiro)",
+   "resultado": "3 escondidos"
+  },
+  {
+   "nome": "pao",
+   "acao": "Bash(./banir pao)",
+   "resultado": "pão: bloqueado"
+  },
+  {
+   "nome": "selfie",
+   "acao": "Write(antes.jpg)",
+   "resultado": "foto do antes ok"
+  },
+  {
+   "nome": "motivacao",
+   "acao": "Read(frases.txt)",
+   "resultado": "\"foco\" x 200"
+  },
+  {
+   "nome": "linkedin",
+   "acao": "Write(post.md)",
+   "resultado": "'acordei 5h' ok"
+  },
+  {
+   "nome": "feira",
+   "acao": "Write(lista.md)",
+   "resultado": "19 folhas verdes"
+  },
+  {
+   "nome": "roupa",
+   "acao": "Read(calca38.txt)",
+   "resultado": "meta: fechar zíper"
+  },
+  {
+   "nome": "fome",
+   "acao": "Bash(./ignorar)",
+   "resultado": "fome silenciada"
+  },
+  {
+   "nome": "aniversario",
+   "acao": "Grep(convites)",
+   "resultado": "2 festas recusadas"
+  },
+  {
+   "nome": "playlist",
+   "acao": "Write(treino.m3u)",
+   "resultado": "4h de funk ok"
+  },
+  {
+   "nome": "grupo",
+   "acao": "Write(grupo.txt)",
+   "resultado": "grupo fit criado"
+  },
+  {
+   "nome": "cafe",
+   "acao": "Edit(cafe.cfg)",
+   "resultado": "café amargo ok"
+  },
+  {
+   "nome": "espelho",
+   "acao": "Bash(./polir)",
+   "resultado": "espelho sem mancha"
+  },
+  {
+   "nome": "sono",
+   "acao": "Edit(cama.cfg)",
+   "resultado": "8h agendadas"
+  },
+  {
+   "nome": "contrato",
+   "acao": "Write(jura.md)",
+   "resultado": "assinado 3 vezes"
+  }
+ ],
+ "astra": [
+  {
+   "nome": "satelite",
+   "acao": "Bash(./vigiar)",
+   "resultado": "geladeira na mira"
+  },
+  {
+   "nome": "clonagem",
+   "acao": "Bash(./clonar eu)",
+   "resultado": "clone no treino"
+  },
+  {
+   "nome": "padaria",
+   "acao": "Bash(./comprar)",
+   "resultado": "padaria lacrada"
+  },
+  {
+   "nome": "cheiro",
+   "acao": "Bash(./filtro)",
+   "resultado": "cheiro de pão: off"
+  },
+  {
+   "nome": "avo",
+   "acao": "Write(avo.yaml)",
+   "resultado": "\"come mais\" mutado"
+  },
+  {
+   "nome": "lei",
+   "acao": "Write(lei.md)",
+   "resultado": "coxinha proibida"
+  },
+  {
+   "nome": "economia",
+   "acao": "Bash(./inflar)",
+   "resultado": "coxinha a R$ 900"
+  },
+  {
+   "nome": "geladeira",
+   "acao": "Bash(./cadeado)",
+   "resultado": "senha: 47 dígitos"
+  },
+  {
+   "nome": "mae",
+   "acao": "Bash(./negociar)",
+   "resultado": "mãe: em análise"
+  },
+  {
+   "nome": "relogio",
+   "acao": "Bash(./sem 23h)",
+   "resultado": "23h removida"
+  },
+  {
+   "nome": "sonho",
+   "acao": "Bash(./censurar)",
+   "resultado": "sonhos sem pizza"
+  },
+  {
+   "nome": "tempo",
+   "acao": "Edit(segunda.cal)",
+   "resultado": "segunda: 9 dias"
+  },
+  {
+   "nome": "genetica",
+   "acao": "Edit(dna.fasta)",
+   "resultado": "gene da fome: off"
+  },
+  {
+   "nome": "reflexo",
+   "acao": "Bash(./afinar)",
+   "resultado": "espelho afinado"
+  },
+  {
+   "nome": "multiverso",
+   "acao": "Read(eu_fit.bin)",
+   "resultado": "eu fitness achado"
+  },
+  {
+   "nome": "orbita",
+   "acao": "Bash(./lua)",
+   "resultado": "gravidade -40%"
+  },
+  {
+   "nome": "fisica",
+   "acao": "Edit(fisica.cfg)",
+   "resultado": "caloria = 0 joule"
+  },
+  {
+   "nome": "universo",
+   "acao": "Bash(./reboot)",
+   "resultado": "big bang v2 ok"
+  },
+  {
+   "nome": "paraiso",
+   "acao": "Edit(ceu.json)",
+   "resultado": "anjo de personal"
+  },
+  {
+   "nome": "alma",
+   "acao": "Bash(./sync alma)",
+   "resultado": "alma 12% gordura"
+  }
+ ],
+ "cena_pixel": "Cozinha escura em pixel art. No centro, uma geladeira aberta brilhando em luz branca, presa com correntes e um cadeado enorme de teclado numérico. Na frente dela, o personagem de pijama, de costas, com a mão estendida. Pela janela, uma lua gigante e um satélite apontando um laser vermelho para a geladeira. Balões de fala saem da geladeira e se multiplicam até cobrir a tela, com glitch e tremor.",
+ "personagem_dialogo": "Geladeira",
+ "fala_repetida": "só um pedacinho...",
+ "baloes": [
+  "só um pedacinho",
+  "ninguém tá vendo",
+  "segunda começa",
+  "amanhã eu corro",
+  "um não faz mal",
+  "salada é planta",
+  "pudim te ama",
+  "coxinha chamando",
+  "só a borda",
+  "pizza tem tomate",
+  "refri zero é água",
+  "foco... no pão",
+  "hoje é sábado",
+  "a vó deixou",
+  "abre a geladeira"
+ ],
+ "logs": [
+  {
+   "nivel": "WARN",
+   "msg": "alarme: soneca x9 · Timeout 05:00 -> 09:40"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "linkedin: 'acordei 5h' às 11h40 · FakeNews"
+  },
+  {
+   "nivel": "WARN",
+   "msg": "vo: acorda 4h desde 1962 · YouLoseError"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "academia: plano anual · 0 check-ins"
+  },
+  {
+   "nivel": "WARN",
+   "msg": "agua: meta 3L · 1 copo detectado"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "frango: sem sal · TasteNotFoundError"
+  },
+  {
+   "nivel": "WARN",
+   "msg": "salada: murchou · garbage collector levou"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "contrato: assinado 3x · rasgado 4x"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "lanche: maçã · ref=biscoito_recheado"
+  },
+  {
+   "nivel": "WARN",
+   "msg": "fome: silenciada · voltou no volume 200%"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "pao: bloqueado · bypass via padaria 2"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "brigadeiro: 3 escondidos · 0 encontrados"
+  },
+  {
+   "nivel": "INFO",
+   "msg": "marmita: 7 potes · cachorro aprovou todos"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "delivery: apps removidos · pediu pelo site"
+  },
+  {
+   "nivel": "WARN",
+   "msg": "geladeira: aberta 47x · DoorLeakException"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "clone: foi ao treino · voltou com açaí"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "coxinha: proibida · contrabando detectado"
+  },
+  {
+   "nivel": "WARN",
+   "msg": "segunda: 9 dias · todos viraram domingo"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "avo: 'come mais' mutado · fallback=olhar"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "satelite: mira na geladeira · você na frente"
+  },
+  {
+   "nivel": "INFO",
+   "msg": "espelho: afinado · você gostou, mantém"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "gravidade: -40% · pizza flutuou até você"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "fisica: caloria = 0 · Newton pediu as contas"
+  },
+  {
+   "nivel": "WARN",
+   "msg": "sonho: sem pizza · sonhou com lasanha"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "economia: coxinha R$ 900 · parcelou em 12x"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "cadeado: senha de 47 dígitos · era 1234"
+  },
+  {
+   "nivel": "WARN",
+   "msg": "multiverso: eu fitness · também desistiu"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "relogio: 23h removida · 22h59 durou 4h"
+  },
+  {
+   "nivel": "WARN",
+   "msg": "cheiro: filtro caiu · pão de queijo vazou"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "dna: gene da fome off · gene da gula on"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "mae: em análise · RecursionError: lasanha"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "foto_antes: ok · foto_depois: 404"
+  },
+  {
+   "nivel": "WARN",
+   "msg": "calca_38: zíper · BufferOverflowError"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "motivacao: 'foco' x200 · leu 'fofo'"
+  },
+  {
+   "nivel": "INFO",
+   "msg": "playlist: funk tocou · dançou: -12 kcal"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "universo: big bang v2 · nasceu um pastel"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "paraiso: anjo personal · faltou: choveu"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "alma: 12% gordura · corpo: 'e eu?'"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "ULTRACODE: 50 agentes · 0 dietas"
+  },
+  {
+   "nivel": "ERR",
+   "msg": "sistema: SIGFOME recebido · core dumped"
+  }
+ ],
+ "chat_final": {
+  "grupo": "Família",
+  "subtitulo": "Mãe, Pai, Tia, você",
+  "mensagens": [
+   {
+    "autor": "Mãe",
+    "texto": "Domingo tem lasanha. Vem?",
+    "minha": false,
+    "hora": "11:02"
+   },
+   {
+    "autor": "Você",
+    "texto": "Não, começo a dieta segunda",
+    "minha": true,
+    "hora": "11:03"
+   },
+   {
+    "autor": "Pai",
+    "texto": "Disse isso nas últimas 47 segundas",
+    "minha": false,
+    "hora": "11:03"
+   },
+   {
+    "autor": "Tia",
+    "texto": "Eu levo o pudim",
+    "minha": false,
+    "hora": "11:04"
+   },
+   {
+    "autor": "Você",
+    "texto": "Chego 11h30. Guarda a ponta",
+    "minha": true,
+    "hora": "11:04"
+   }
+  ]
+ }
+}

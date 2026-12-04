@@ -1,0 +1,11 @@
+{
+  "name": "tio-do-zap",
+  "version": "1.0.0",
+  "private": true,
+  "description": "o debate do século.",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "node dist/main.js",
+    "claude": "node claude.js"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "namorada-virtual",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ela existe. confia.",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "node dist/main.js",
+    "claude": "node claude.js"
+  }
+}

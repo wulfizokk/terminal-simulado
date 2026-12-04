@@ -1,0 +1,11 @@
+{
+  "name": "dieta-segunda",
+  "version": "1.0.0",
+  "private": true,
+  "description": "começa segunda. agora vai.",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "node dist/main.js",
+    "claude": "node claude.js"
+  }
+}

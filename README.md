@@ -15,16 +15,27 @@ Node puro, sem dependências. É humor: os modelos, o painel ULTRACODE e os 50 a
 
 | Pasta | Pedido | Jogo do `npm start` |
 |---|---|---|
+| [`temas/entrevista-rh`](temas/entrevista-rh) **(motor v2)** | me arrumar um emprego | entrevista com o RH na sala 4B; teclas 1–4; termina REPROVADO e no portal de vagas |
 | [`temas/tio-do-zap`](temas/tio-do-zap) | ganhar uma discussão com o tio no grupo da família | luta no ringue VOCÊ vs TIO DO ZAP; teclas 1–4 (fonte, print, áudio, sair do grupo) |
 | [`temas/namorada-virtual`](temas/namorada-virtual) | montar uma namorada virtual | encontro no restaurante com a Luna; teclas 1–4; ela termina com você |
 | [`temas/dieta-segunda`](temas/dieta-segunda) | começar a dieta na segunda | fugir da geladeira (setas e espaço) |
+
+## Motor v2 (entrevista-rh)
+
+Feito depois de estudar os reels mais vistos do formato:
+
+- painel no estilo **tmux com 10 colunas** (fable-1…5 em cima, astra-1…5 embaixo), cada uma uma mini sessão do Claude;
+- **`@fable-3 mensagem`** fala com um agente; no caos, `synchronize-panes` e o texto digitado aparece em todos os painéis;
+- `npm start` sai para um shell (`[detached (from session …)]`) e roda um **build realista** antes do jogo;
+- o jogo tem barra de **fps**, caixa de diálogo com **máquina de escrever**, **console de log** embaixo e um **contador que dobra**;
+- o crash usa **erros reais com o tema** (git 403, ping timeout, `API Error: 403`, `zsh: permission denied`) e termina numa tela de "app" do tema.
 
 ## Rodar
 
 Precisa de Node 18+ e um terminal com truecolor (VS Code, Windows Terminal, iTerm2...).
 
 ```bash
-cd temas/tio-do-zap
+cd temas/entrevista-rh
 node claude.js
 ```
 
